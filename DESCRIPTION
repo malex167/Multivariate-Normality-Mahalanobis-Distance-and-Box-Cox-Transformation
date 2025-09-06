@@ -1,0 +1,16 @@
+Package: LAB7ALEXFORCEMATH5793
+Type: Package
+Title: Lab 7 Multivariate Analysis
+Version: 0.1.0
+Author: Who wrote it
+Maintainer: Alex Force <michael.a.force-1@ou.edu>
+Description: The lab 7 package provides 3 functions (pronorm, statdist, and myboxcox) all with the intent to analyze marginal and multivariate normality. The final of which, myboxcox, identifies the lambda value required to optimize the transformation of non normal distributions. 
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: dplyr, ggplot2
+LazyData: true
+RoxygenNote: 7.3.2
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr

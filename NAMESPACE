@@ -1,0 +1,5 @@
+exportPattern("^[[:alpha:]]+")
+importFrom("ggplot2", "ggplot", "geom_point", "stat_smooth", "ggtitle", "aes", "xlab", "ylab")
+importFrom("dplyr", "select_if")
+importFrom("graphics", "points")
+importFrom("stats", "cov", "optimize", "qchisq", "qnorm", "sd")
